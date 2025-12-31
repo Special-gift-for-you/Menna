@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b1e2e">
+  <title>Special Gift 💜</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<div class="hearts-container"></div>
+
+<!-- 🩺 Medical Dream Layer -->
+<div class="dental-layer">
+  <span class="dental-icon d1">🩺</span>
+  <span class="dental-icon d2">✨</span>
+  <span class="dental-icon d3">⚕️</span>
+</div>
+
+<div class="app">
+
+  <!-- Page 1 : Login -->
+  <div class="card login" id="page1">
+    <div class="year-box">2026</div>
+    <div class="tree-emoji">🎄</div>
+    <h1 class="title">Special Gift</h1>
+
+    <input type="password" id="password" placeholder="😍تاريخ عيد ميلادك يمنون">
+    <button onclick="goNext()">دخول</button>
+
+    <div class="icons">📚 ✨ 🩺 ⚕️</div>
+  </div>
+
+  <!-- Page 2 : Message -->
+  <div class="card hidden" id="page2">
+    <h2>سنة جديدة… وإنتي معانا 💕</h2>
+
+    <p>
+      بداية سنة جديدة، وانتي معايا في السنين اللي فاتت واللي جاية 🤍
+     سنة بنبدأها وإحنا في تالتة ثانوي، ضغط وتعب وأحلام كبيرة.
+      أنا نفسي في أسنان، وانتي نفسك في طب بشري.
+      الطريق مش سهل، بس ولا واحد فينا اختار السهل.
+      كل يوم مذاكرة هو خطوة أقرب للحلم.
+      بنتعب ونقع ونقوم تاني، بس ما بنستسلمش.
+      وجودك جنبي قوة وسند في أصعب وقت.
+      السنة دي مش عادية، دي سنة مصير وبدايات.
+      يا رب تعبنا يفرح قلوبنا.
+      ونوصل سوا للي بنحلم بيه
+    </p>
+
+    <!-- Study Quotes -->
+    <div class="study-quotes">
+      <p>• تعب النهارده = راحة بكرة</p>
+      <p>• كل يوم مذاكرة بيقربك من حلمك</p>
+      <p>• طب بشري مستنيكي 🩺</p>
+    </div>
+
+    <div class="scroll-hint">
+      <span class="arrow">↓</span>
+      <span class="text">كمّلي</span>
+    </div>
+
+    <button onclick="goNext2()">الرسالة الأخيرة</button>
+  </div>
+
+  <!-- Page 3 : Final -->
+  <div class="card special-bg hidden" id="page3">
+    <h1 class="name">Menna 🤍</h1>
+
+    <p class="final-message">
+     إحنا عارفين السنة دي مش هتبقى سهلة، لكن كل تعبنا في المرحلة دي هيكون له معنى. انتي بتسعي لطب بشري وأنا لأسنان، وكل حلم محتاج صبر ومجهود، وده اللي هيخلينا نوصل.
+      مش مهم الطريق طويل أو فيه تحديات، المهم نفضل ثابتين ومركزين على هدفنا، وكل خطوة صغيرة بتقربنا أكتر من حلمنا الكبير. كل يوم مذاكرة وكل امتحان هو فرصة نثبت لنفسنا قدراتنا.
+      السنة دي هتكون مليانة إنجازات، ومع كل نجاح صغير هنحتفل ونفتكر قد إيه تعبنا كان يستاهل. لازم نآمن بنفسنا ونكمل بإرادة وعزيمة، ونخلي كل لحظة بتعدي تكون خطوة للأمام.
+      السنة دي هتخلينا أقوى، وأقرب لحلمنا، وكل تعب هيتحول لنجاح حقيقي. يلا نبدأها بعزيمة ونشاط ونخليها سنة ما تتنسيش، سنة الإنجازات والفرح الحقيقي.
+    </p>
+
+    <div class="dream-line">
+      حلمك طب بشري… وإنتي قدّه 🦷
+    </div>
+
+    <div class="scroll-hint">
+      <span class="arrow">↓</span>
+      <span class="text">آخر حاجة</span>
+    </div>
+
+    <div class="memory-box">
+      <img src="bac.jpeg" alt="memory">
+    </div>
+
+    <button class="fixed-finish" onclick="finish()">إنهاء</button>
+  </div>
+
+</div>
+
+<!-- Final Screen -->
+<div class="overlay hidden" id="finalScreen">
+  <div class="finalBox">
+    <div class="date">Happy New Year🤍</div>
+    <div class="countdown" id="countdown">2026</div>
+  </div>
+</div>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<canvas id="snowCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
